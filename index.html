@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Para Rikelly 💜</title>
+
+    <!-- Fonte Romântica -->
+    <link href="https://fonts.googleapis.com/css2?family=Parisienne&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "Georgia", serif;
+            background: linear-gradient(135deg, #c18bff, #b36dff, #d9b3ff);
+            background-size: 300% 300%;
+            animation: fundoAnimado 12s ease infinite;
+            color: #fff;
+            overflow-x: hidden;
+        }
+
+        @keyframes fundoAnimado {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 80px auto;
+            background: rgba(255, 255, 255, 0.12);
+            padding: 40px;
+            border-radius: 18px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 0 18px rgba(0,0,0,0.25);
+        }
+
+        header {
+            text-align: center;
+            font-size: 48px;
+            font-family: "Parisienne", cursive;
+            margin-top: 40px;
+            text-shadow: 0 0 12px rgba(255,255,255,0.8);
+        }
+
+        #textoDigitando, #textoFuturo, #textoFinal {
+            white-space: pre-wrap;
+            border-right: 3px solid #fff;
+            animation: cursorBlink 0.9s infinite;
+            font-size: 22px;
+            line-height: 1.9;
+            color: #f9eaff;
+            text-shadow: 0 0 6px rgba(0,0,0,0.25);
+            margin-bottom: 30px;
+        }
+
+        @keyframes cursorBlink {
+            0%, 100% { border-color: transparent; }
+            50% { border-color: #fff; }
+        }
+
+        #textoFinal {
+            font-family: "Parisienne", cursive;
+            font-size: 50px;
+            text-align: center;
+            border-right: none !important;
+            margin-top: 20px;
+        }
+
+        .mensagemFinal {
+            position: relative;
+            margin-top: 60px;
+            text-align: center;
+            padding: 50px 0;
+        }
+
+        /* Coração gigante lilás cinematográfico */
+        .coraoBrilhante {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 260px;
+            height: 260px;
+            transform: translate(-50%, -50%) scale(0);
+            z-index: -1;
+            background: radial-gradient(circle at 30% 30%, #c18bff, #b36dff, #d9b3ff);
+            filter: blur(14px);
+            opacity: 0;
+            clip-path: polygon(
+                50% 75%, 61% 63%, 70% 55%, 79% 48%, 88% 39%, 92% 28%, 92% 20%, 
+                89% 13%, 84% 8%, 77% 5%, 69% 5%, 62% 8%, 56% 13%, 50% 20%, 
+                44% 13%, 38% 8%, 31% 5%, 23% 5%, 16% 8%, 11% 13%, 8% 20%, 
+                8% 28%, 12% 39%, 21% 48%, 30% 55%, 39% 63%
+            );
+            transition: transform 1.5s ease-out, opacity 1.5s ease-out, filter 1.5s ease-out;
+        }
+
+        @keyframes pulsar {
+            0% { transform: translate(-50%, -50%) scale(1); opacity: 0.7; filter: blur(14px);}
+            50% { transform: translate(-50%, -50%) scale(1.15); opacity: 0.9; filter: blur(22px);}
+            100% { transform: translate(-50%, -50%) scale(1); opacity: 0.7; filter: blur(14px);}
+        }
+
+        .heart {
+            position: fixed;
+            bottom: -20px;
+            color: #ffb7ff;
+            pointer-events: none;
+            animation: subir linear;
+            opacity: 0.8;
+        }
+
+        @keyframes subir {
+            0% { transform: translateY(0); opacity: 0.8; }
+            100% { transform: translateY(-120vh); opacity: 0; }
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>Para a minha amada Rikelly 💜</header>
+
+    <div class="container">
+
+        <p id="textoDigitando"></p>
+        <p id="textoFuturo"></p>
+
+        <div class="mensagemFinal">
+            <div class="coraoBrilhante" id="coraoFinal"></div>
+            <span id="textoFinal"></span>
+        </div>
+
+    </div>
+
+    <script>
+        /* Corações flutuando */
+        function criarCoracoes() {
+            const heart = document.createElement("div");
+            heart.classList.add("heart");
+            heart.innerHTML = "💜";
+            heart.style.left = Math.random() * 100 + "vw";
+            heart.style.fontSize = Math.random() * 20 + 15 + "px";
+            heart.style.animationDuration = Math.random() * 4 + 6 + "s";
+            document.body.appendChild(heart);
+            setTimeout(() => heart.remove(), 9000);
+        }
+        setInterval(criarCoracoes, 400);
+
+        const textos = [
+`Rikelly, mesmo que a distância tente nos separar, nada consegue diminuir o que sinto por você.
+Todos os dias, quando acordo, penso em como será o momento em que finalmente poderei te abraçar.
+É incrível como alguém que ainda não vi pessoalmente consegue significar tanto para mim.
+
+Você é a prova de que o amor não entende de fronteiras, nem de quilômetros, nem de falta de toque.
+Ele acontece no olhar, na voz, nas mensagens, nos detalhes… e no jeito único como você faz o meu coração
+se sentir em casa, mesmo tão longe.`,
+
+`Rikelly, eu penso tanto no futuro que quero viver ao seu lado…
+Quero dias simples, daqueles cheios de risadas bobas e abraços demorados.
+Quero te ver acordando com o cabelo bagunçado, te chamar pra perto quando o mundo estiver difícil,
+e dividir com você todos os pequenos detalhes que tornam a vida bonita.
+
+Quero construir memórias ao seu lado, desde as menores até aquelas que a gente vai lembrar para sempre:
+nosso primeiro encontro, nossas viagens, nossos planos, nossos sonhos.
+
+Quero caminhar com você, descobrir lugares novos, viver histórias que só fazem sentido
+porque é você quem está nelas.
+
+E acima de tudo… quero te amar com calma, com verdade, com intensidade — todos os dias,
+por tudo que você é.`,
+
+`Para sempre seu...
+Eu te amo, Rikelly 💜`
+        ];
+
+        const destinos = [
+            document.getElementById("textoDigitando"),
+            document.getElementById("textoFuturo"),
+            document.getElementById("textoFinal")
+        ];
+
+        let textoAtual = 0;
+        let indiceLetra = 0;
+
+        function digitar() {
+            let destino = destinos[textoAtual];
+            let conteudo = textos[textoAtual];
+
+            if (indiceLetra < conteudo.length) {
+                destino.textContent += conteudo.charAt(indiceLetra);
+                indiceLetra++;
+                setTimeout(digitar, 33);
+            } else {
+                textoAtual++;
+                indiceLetra = 0;
+
+                if (textoAtual < textos.length) {
+                    setTimeout(digitar, 800);
+                } else {
+                    // Aparece o coração lilás cinematográfico
+                    const coracao = document.getElementById("coraoFinal");
+
+                    setTimeout(() => {
+                        coracao.style.opacity = "0.8";
+                        coracao.style.transform = "translate(-50%, -50%) scale(1)";
+                        coracao.style.background = "radial-gradient(circle at 30% 30%, #c18bff, #b36dff, #d9b3ff)";
+                        coracao.style.filter = "blur(18px) drop-shadow(0 0 25px #b36dff)";
+                    }, 300);
+
+                    setTimeout(() => {
+                        coracao.style.animation = "pulsar 4s infinite ease-in-out";
+                    }, 1800);
+                }
+            }
+        }
+
+        digitar();
+    </script>
+
+</body>
+</html>
